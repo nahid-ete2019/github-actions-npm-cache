@@ -5,7 +5,7 @@ The working project for the guide [Cache npm dependencies in GitHub Actions](htt
 ## Use it
 
 1. Click **Use this template** to make your own copy.
-2. Open the **Actions** tab of your copy and run the workflow, or push a change.
+2. Open the **Actions** tab of your copy and push a change to `main`.
 3. Open the `test` job. Look at **Set up Node** and **Post Set up Node** to see the cache messages.
 
 You need Node.js 24 to run it on your computer:

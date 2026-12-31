@@ -1,0 +1,11 @@
+{
+  "name": "hello-cache",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "eslint": "^10.17.0"
+  }
+}
